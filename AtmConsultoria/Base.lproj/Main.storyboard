@@ -63,6 +63,9 @@
                                                 <buttonConfiguration key="configuration" style="filled">
                                                     <backgroundConfiguration key="background" image="menu_empresa" imageContentMode="scaleAspectFill"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <segue destination="oZC-zw-CO3" kind="show" id="9gd-s7-xGy"/>
+                                                </connections>
                                             </button>
                                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yGJ-Hi-lTK">
                                                 <rect key="frame" x="132" y="0.0" width="116" height="121"/>
@@ -142,6 +145,22 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="ev9-1b-uob" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="1863" y="-349"/>
+        </scene>
+        <!--Empresa-->
+        <scene sceneID="LOM-RL-QpW">
+            <objects>
+                <viewController id="oZC-zw-CO3" userLabel="Empresa" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Kid-Cr-de8">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="6cx-iZ-fKy"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="A Empresa" style="editor" id="65u-aI-JTP"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="AeM-0D-JR3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1863" y="297"/>
         </scene>
     </scenes>
     <resources>

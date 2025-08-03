@@ -48,6 +48,9 @@
                                                 <buttonConfiguration key="configuration" style="filled">
                                                     <backgroundConfiguration key="background" image="menu_contato" imageContentMode="scaleAspectFill"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <segue destination="YR9-ag-c3V" kind="show" id="XIR-is-QDI"/>
+                                                </connections>
                                             </button>
                                         </subviews>
                                     </stackView>
@@ -122,7 +125,23 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="DbW-wN-zvh" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1864" y="-919"/>
+            <point key="canvasLocation" x="1863" y="-1009"/>
+        </scene>
+        <!--Contato-->
+        <scene sceneID="rZB-Lt-xrr">
+            <objects>
+                <viewController id="YR9-ag-c3V" userLabel="Contato" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="tHJ-xk-QNf">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="glH-u8-sS2"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Contato" style="editor" id="mMn-FB-n6q"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="ev9-1b-uob" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1863" y="-349"/>
         </scene>
     </scenes>
     <resources>

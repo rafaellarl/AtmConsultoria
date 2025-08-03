@@ -9,6 +9,24 @@
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
+        <!--Navigation Controller-->
+        <scene sceneID="npL-jh-8F9">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="NYV-bV-iyD" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="4j8-j3-wOe">
+                        <rect key="frame" x="0.0" y="124" width="440" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="f4e-zb-FgW"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1ym-vc-eXS" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="130.53435114503816" y="-27.464788732394368"/>
+        </scene>
         <!--Home-->
         <scene sceneID="tne-QT-ifu">
             <objects>
@@ -77,6 +95,9 @@
                                                 <buttonConfiguration key="configuration" style="filled">
                                                     <backgroundConfiguration key="background" image="menu_servico" imageContentMode="scaleAspectFill"/>
                                                 </buttonConfiguration>
+                                                <connections>
+                                                    <segue destination="B8X-hb-jfK" kind="show" id="F7w-XO-Vsp"/>
+                                                </connections>
                                             </button>
                                         </subviews>
                                     </stackView>
@@ -95,24 +116,6 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="1057.2519083969464" y="-27.464788732394368"/>
-        </scene>
-        <!--Navigation Controller-->
-        <scene sceneID="npL-jh-8F9">
-            <objects>
-                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="NYV-bV-iyD" sceneMemberID="viewController">
-                    <toolbarItems/>
-                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="4j8-j3-wOe">
-                        <rect key="frame" x="0.0" y="124" width="440" height="44"/>
-                        <autoresizingMask key="autoresizingMask"/>
-                    </navigationBar>
-                    <nil name="viewControllers"/>
-                    <connections>
-                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="f4e-zb-FgW"/>
-                    </connections>
-                </navigationController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="1ym-vc-eXS" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
-            </objects>
-            <point key="canvasLocation" x="130.53435114503816" y="-27.464788732394368"/>
         </scene>
         <!--Clientes-->
         <scene sceneID="NNh-ge-LY4">
@@ -144,7 +147,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="ev9-1b-uob" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1863" y="-349"/>
+            <point key="canvasLocation" x="2108" y="-349"/>
         </scene>
         <!--Empresa-->
         <scene sceneID="LOM-RL-QpW">
@@ -160,7 +163,23 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="AeM-0D-JR3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1863" y="297"/>
+            <point key="canvasLocation" x="2107" y="303"/>
+        </scene>
+        <!--Serviços-->
+        <scene sceneID="ebo-UA-wtY">
+            <objects>
+                <viewController id="B8X-hb-jfK" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="k1h-mB-rGj">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="w8d-1U-SV0"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="Serviços" style="editor" id="p9d-WX-ol7"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="XMc-xp-BdQ" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1057" y="696"/>
         </scene>
     </scenes>
     <resources>

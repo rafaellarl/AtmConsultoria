@@ -17,71 +17,68 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" image="logo" translatesAutoresizingMaskIntoConstraints="NO" id="GT3-cW-vag">
-                                <rect key="frame" x="52" y="118" width="289" height="128"/>
-                                <constraints>
-                                    <constraint firstAttribute="height" constant="128" id="9C2-CK-2v8"/>
-                                </constraints>
-                            </imageView>
-                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="6pz-QX-WFp">
-                                <rect key="frame" x="52" y="262" width="289" height="128"/>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="vvS-p9-4fR">
+                                <rect key="frame" x="72.666666666666686" y="231" width="248" height="390"/>
                                 <subviews>
-                                    <button opaque="NO" contentMode="scaleAspectFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bQi-dK-VTv">
-                                        <rect key="frame" x="0.0" y="0.0" width="136.66666666666666" height="128"/>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="filled">
-                                            <backgroundConfiguration key="background" image="menu_cliente" imageContentMode="scaleAspectFill"/>
-                                        </buttonConfiguration>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="inI-82-wBd">
-                                        <rect key="frame" x="152.66666666666663" y="0.0" width="136.33333333333337" height="128"/>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="filled">
-                                            <backgroundConfiguration key="background" image="menu_contato"/>
-                                        </buttonConfiguration>
-                                    </button>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="logo" translatesAutoresizingMaskIntoConstraints="NO" id="GT3-cW-vag">
+                                        <rect key="frame" x="0.0" y="0.0" width="248" height="116"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="116" id="kaw-WW-lu3"/>
+                                        </constraints>
+                                    </imageView>
+                                    <stackView opaque="NO" contentMode="scaleAspectFill" distribution="fillEqually" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="Ztc-Ro-6OX">
+                                        <rect key="frame" x="0.0" y="132" width="248" height="121"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="fill" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="F3s-ur-QGW">
+                                                <rect key="frame" x="0.0" y="0.0" width="116" height="121"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled">
+                                                    <backgroundConfiguration key="background" image="menu_cliente" imageContentMode="scaleAspectFill"/>
+                                                </buttonConfiguration>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="VVM-Mt-7Ve">
+                                                <rect key="frame" x="132" y="0.0" width="116" height="121"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="121" id="a4N-BA-tOr"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled">
+                                                    <backgroundConfiguration key="background" image="menu_contato" imageContentMode="scaleAspectFill"/>
+                                                </buttonConfiguration>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleAspectFill" distribution="fillEqually" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="JBf-ed-Q4t">
+                                        <rect key="frame" x="0.0" y="269" width="248" height="121"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="fill" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Aqx-uf-Dnn">
+                                                <rect key="frame" x="0.0" y="0.0" width="116" height="121"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled">
+                                                    <backgroundConfiguration key="background" image="menu_empresa" imageContentMode="scaleAspectFill"/>
+                                                </buttonConfiguration>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yGJ-Hi-lTK">
+                                                <rect key="frame" x="132" y="0.0" width="116" height="121"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="116" id="9lK-fC-lUI"/>
+                                                    <constraint firstAttribute="height" constant="121" id="O2h-eA-JjI"/>
+                                                </constraints>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled">
+                                                    <backgroundConfiguration key="background" image="menu_servico" imageContentMode="scaleAspectFill"/>
+                                                </buttonConfiguration>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
                                 </subviews>
-                                <constraints>
-                                    <constraint firstAttribute="height" constant="128" id="09h-jp-fCt"/>
-                                </constraints>
-                            </stackView>
-                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="16" translatesAutoresizingMaskIntoConstraints="NO" id="fhh-du-pFA">
-                                <rect key="frame" x="52" y="406" width="289" height="128"/>
-                                <subviews>
-                                    <button opaque="NO" contentMode="scaleAspectFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ZcM-dP-E8m">
-                                        <rect key="frame" x="0.0" y="0.0" width="136.66666666666666" height="128"/>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="filled">
-                                            <backgroundConfiguration key="background" image="menu_empresa" imageContentMode="scaleAspectFill"/>
-                                        </buttonConfiguration>
-                                    </button>
-                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="5QB-tK-tNC">
-                                        <rect key="frame" x="152.66666666666663" y="0.0" width="136.33333333333337" height="128"/>
-                                        <state key="normal" title="Button"/>
-                                        <buttonConfiguration key="configuration" style="filled">
-                                            <backgroundConfiguration key="background" image="menu_servico"/>
-                                        </buttonConfiguration>
-                                    </button>
-                                </subviews>
-                                <constraints>
-                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="128" id="9kO-Hp-cS5"/>
-                                    <constraint firstAttribute="height" constant="128" id="dJr-7V-aft"/>
-                                </constraints>
                             </stackView>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="fhh-du-pFA" secondAttribute="trailing" constant="52" id="JGa-sx-k0Z"/>
-                            <constraint firstItem="6pz-QX-WFp" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="OfH-b3-3xQ"/>
-                            <constraint firstItem="GT3-cW-vag" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="P4w-5S-K0W"/>
-                            <constraint firstItem="fhh-du-pFA" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="Si8-wz-joe"/>
-                            <constraint firstItem="6pz-QX-WFp" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="52" id="bxY-nU-33A"/>
-                            <constraint firstItem="GT3-cW-vag" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="gXR-Nk-5Yp"/>
-                            <constraint firstItem="fhh-du-pFA" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="52" id="mdx-GZ-pBc"/>
-                            <constraint firstAttribute="trailing" secondItem="6pz-QX-WFp" secondAttribute="trailing" constant="52" id="raJ-Uz-s2A"/>
-                            <constraint firstItem="fhh-du-pFA" firstAttribute="top" secondItem="6pz-QX-WFp" secondAttribute="bottom" constant="16" id="vJM-Ez-zMB"/>
-                            <constraint firstItem="6pz-QX-WFp" firstAttribute="top" secondItem="GT3-cW-vag" secondAttribute="bottom" constant="16" id="y3Q-I0-Vnr"/>
+                            <constraint firstItem="vvS-p9-4fR" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="cIu-x0-cq0"/>
+                            <constraint firstItem="vvS-p9-4fR" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="uqu-en-8ld"/>
                         </constraints>
                     </view>
                 </viewController>
